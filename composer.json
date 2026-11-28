@@ -1,0 +1,16 @@
+{
+    "name": "droplopay/droplopay-php",
+    "description": "Official PHP SDK for DroploPay payment gateway (bKash, Nagad, Rocket, bank).",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["droplopay", "bkash", "nagad", "rocket", "payment", "bangladesh"],
+    "homepage": "https://droplopay.com",
+    "require": {
+        "php": ">=7.4",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "autoload": {
+        "classmap": ["src/"]
+    }
+}
